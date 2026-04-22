@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jaspreet | Shopify Developer</title>
+    <meta
+      name="description"
+      content="Portfolio website for Jaspreet, a Shopify developer with 2 years of experience building conversion-focused e-commerce experiences."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas class="noise-layer" id="noiseLayer" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span>Jaspreet Kaur | Shopify Developer</span>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Shopify Developer • SocialChaat</p>
+          <h1>
+            I build e-commerce storefronts that feel premium,
+            <span>move fast</span>, and convert.
+          </h1>
+          <p class="hero-text">
+            Jaspreet, a Shopify developer with 2 years of experience, currently
+            working at SocialChaat and shipping storefront experiences for 25+
+            e-commerce brands.
+          </p>
+          <div class="hero-actions">
+          <a
+            class="button button-primary"
+            href="#contact"
+            data-glitch="Start a Project"
+          >
+            Start a Project
+          </a>
+            <a
+              class="button button-secondary"
+              href="#work"
+              data-glitch="View Selected Work"
+            >
+              View Selected Work
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal reveal-delay-1">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="metric-strip">
+            <article>
+              <span>2+</span>
+              <p>Years Experience</p>
+            </article>
+            <article>
+              <span>25+</span>
+              <p>Brands Worked With</p>
+            </article>
+            <article>
+              <span>100%</span>
+              <p>Shopify Focused</p>
+            </article>
+          </div>
+          <div class="code-card">
+            <div class="code-head">
+              <span></span><span></span><span></span>
+            </div>
+            <pre><code>const storefront = {
+  platform: "Shopify",
+  role: "Developer",
+  focus: [
+    "Custom sections",
+    "Theme performance",
+    "CRO-driven UX",
+    "Pixel-perfect builds"
+  ]
+};</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker">
+        <div class="ticker-track">
+          <span>Shopify Theme Development</span>
+          <span>Liquid Customization</span>
+          <span>Performance Optimization</span>
+          <span>Storefront UX</span>
+          <span>Conversion-first Builds</span>
+          <span>Shopify Theme Development</span>
+          <span>Liquid Customization</span>
+          <span>Performance Optimization</span>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-label reveal">About</div>
+        <div class="section-grid">
+          <div class="section-copy reveal reveal-delay-1">
+            <h2>Building brand-first Shopify experiences with clean execution.</h2>
+            <p>
+              I specialize in developing storefronts that balance visual polish,
+              performance, and merchant flexibility. At SocialChaat, I work on
+              e-commerce projects that need strong UI fidelity and reliable
+              implementation.
+            </p>
+          </div>
+          <div class="stack-panel reveal reveal-delay-2">
+            <div class="stack-card">
+              <p>Current role</p>
+              <strong>Shopify Developer at SocialChaat</strong>
+            </div>
+            <div class="stack-card">
+              <p>Specialties</p>
+              <strong>Liquid, sections, metafields, custom UX, speed</strong>
+            </div>
+            <div class="stack-card">
+              <p>Impact</p>
+              <strong>25+ e-commerce brands across varied categories</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work" id="work">
+        <div class="section-label reveal">Selected Value</div>
+        <div class="cards">
+          <article class="project-card reveal">
+            <p class="project-index">01</p>
+            <h3>High-converting storefront sections</h3>
+            <p>
+              Custom Shopify sections and landing experiences designed for
+              flexibility, faster iteration, and conversion-focused merchandising.
+            </p>
+          </article>
+          <article class="project-card reveal reveal-delay-1">
+            <p class="project-index">02</p>
+            <h3>Brand-accurate theme builds</h3>
+            <p>
+              Pixel-precise implementation from design references with responsive
+              behavior that holds up across devices.
+            </p>
+          </article>
+          <article class="project-card reveal reveal-delay-2">
+            <p class="project-index">03</p>
+            <h3>Performance-conscious development</h3>
+            <p>
+              Lean front-end decisions, efficient assets, and smoother user flows
+              to keep the shopping experience fast and friction-free.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section-label reveal">Process</div>
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <span>01</span>
+            <h3>Decode the brand</h3>
+            <p>
+              Understand the store’s visual language, conversion goals, and
+              merchandising flow before touching the theme.
+            </p>
+          </article>
+          <article class="process-card reveal reveal-delay-1">
+            <span>02</span>
+            <h3>Build with control</h3>
+            <p>
+              Create scalable sections and predictable component behavior so the
+              merchant team can move quickly after launch.
+            </p>
+          </article>
+          <article class="process-card reveal reveal-delay-2">
+            <span>03</span>
+            <h3>Polish the motion</h3>
+            <p>
+              Refine transitions, interaction rhythm, and responsive spacing so
+              the storefront feels intentional rather than templated.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="about-section">
+        <div class="container">
+          
+          <h2 class="about-title">About Me</h2>
+
+          <div class="about-wrapper">
+            
+            <div class="about-image">
+              <img src="Assets/my-image.jpg" alt="jaspreet kaur | shopify developer" loading="lazy"/>
+            </div>
+
+            <div class="about-content">
+              <p>
+                 I’m a Shopify Developer with experience on 25+ stores, specializing in theme customization, UI/UX, 
+                 and building high-converting e-commerce websites.
+              </p>
+
+              <p>
+                When I’m not at my desk, I like experimenting new recipes and watching 
+                new tutorials to keep learning and find new ways to improve my work.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section brands" id="brands">
+        <div class="section-label reveal">Brand Partners</div>
+        <div class="brands-intro reveal reveal-delay-1">
+          <h2>Storefront work across 25+ e-commerce brands.</h2>
+          <p>
+           I’ve worked on improving UI/UX, integrating third-party tools like payment gateways and 
+           shipping solutions, and building high-performing stores that drive sales.
+          </p>
+        </div>
+        <div class="logo-marquee reveal reveal-delay-2" aria-label="Brands worked with">
+          <div class="logo-track">
+            <div class="logo-chip"><span><img src="Assets/barks.png" /></span><strong>Barks&wags</strong></div>
+            <div class="logo-chip"><span><img src="Assets/bio.png" /></span><strong>Bioexotica</strong></div>
+            <div class="logo-chip"><span><img src="Assets/cosiq.png" /></span><strong> Cosiq</strong></div>
+            <div class="logo-chip"><span><img src="Assets/dhariwal.png" /></span><strong>Dhariwal</strong></div>
+            <div class="logo-chip"><span><img src="Assets/evermore.png" /></span><strong>Evermore</strong></div>
+            <div class="logo-chip"><span><img src="Assets/healthstores.png" /></span><strong>Healthstores</strong></div>
+            <div class="logo-chip"><span><img src="Assets/nutri.png" /></span><strong>Nutrispray</strong></div>
+            <div class="logo-chip"><span><img src="Assets/paudha.png" /></span><strong>Paudha</strong></div>
+            <div class="logo-chip"><span><img src="Assets/skoots.png" /></span><strong>Skoots</strong></div>
+            <div class="logo-chip"><span><img src="Assets/t&b.png" /></span><strong>Tummies and bummies</strong></div>
+            <div class="logo-chip"><span><img src="Assets/troost.png" /></span><strong>TROOST</strong></div>
+          </div>
+        </div>
+        <div class="logo-marquee logo-marquee-reverse reveal reveal-delay-2" aria-hidden="true">
+          <div class="logo-track">
+              <div class="logo-chip"><span><img src="Assets/troost.png" /></span><strong>TROOST</strong></div>
+              <div class="logo-chip"><span><img src="Assets/t&b.png" /></span><strong>Tummies and bummies</strong></div>
+              <div class="logo-chip"><span><img src="Assets/skoots.png" /></span><strong>Skoots</strong></div>
+              <div class="logo-chip"><span><img src="Assets/paudha.png" /></span><strong>Paudha</strong></div>
+              <div class="logo-chip"><span><img src="Assets/nutri.png" /></span><strong>Nutrispray</strong></div>
+              <div class="logo-chip"><span><img src="Assets/healthstores.png" /></span><strong>Healthstores</strong></div>
+              <div class="logo-chip"><span><img src="Assets/evermore.png" /></span><strong>Evermore</strong></div>
+              <div class="logo-chip"><span><img src="Assets/dhariwal.png" /></span><strong>Dhariwal</strong></div>
+              <div class="logo-chip"><span><img src="Assets/cosiq.png" /></span><strong>Cosiq</strong></div>
+              <div class="logo-chip"><span><img src="Assets/bio.png" /></span><strong>Bioexotica</strong></div>
+              <div class="logo-chip"><span><img src="Assets/barks.png" /></span><strong>Barks&wags</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Let’s build your next Shopify storefront</p>
+          <h2>Need a developer who can translate design into a polished store?</h2>
+          <p>
+            Available for Shopify theme development, custom section work, and
+            storefront refinement.
+          </p>
+          <a
+            class="button button-secondary"
+            href="tel:+91-9877736174"
+            data-glitch="+91-9877736174"
+          >
+            +91-9877736174
+          </a>
+          <a
+            class="button button-secondary"
+            href="mailto:jaspreetkaurdehar99@gmail.com"
+            data-glitch="jaspreetkaurdehar99@gmail.com"
+          >
+            jaspreetkaurdehar99@gmail.com
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
